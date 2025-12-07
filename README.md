@@ -1,0 +1,1 @@
+# -To-find-minimum-element-from-a-list-of-elements-along-with-its-index-in-the-list.
